@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-APP_VERSION = "1.0"
+APP_VERSION = "1.0.0"
 FONT_FAMILY = "Arial"
 APP_FONT_SIZE = 10
 HEADING_Y = 10
