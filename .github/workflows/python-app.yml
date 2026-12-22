@@ -1,4 +1,3 @@
-
 name: Build FireEVA
 
 on:
@@ -27,12 +26,20 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: |
+            requirements.txt
+            requirements-build.txt
 
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install PySide6 PyInstaller
+          python -m pip install -r requirements-build.txt
+
+      - name: Check imports
+        run: |
+          python -c "import PySide6; import core.assessment; import core.export; import core.project_io; import core.validation; import ui.main_window; print('FireEVA imports OK')"
 
       - name: Build Windows application
         if: runner.os == 'Windows'
@@ -42,7 +49,7 @@ jobs:
       - name: Build macOS application
         if: runner.os == 'macOS'
         run: |
-          python -m PyInstaller --noconfirm --clean --onefile --windowed --name FireEVA main.py
+          python -m PyInstaller --noconfirm --clean --onedir --windowed --name FireEVA main.py
           ditto -c -k --sequesterRsrc --keepParent dist/FireEVA.app FireEVA-macOS.zip
 
       - name: Upload Windows build
@@ -51,6 +58,7 @@ jobs:
         with:
           name: FireEVA-Windows
           path: dist/FireEVA.exe
+          if-no-files-found: error
 
       - name: Upload macOS build
         if: runner.os == 'macOS'
@@ -58,7 +66,8 @@ jobs:
         with:
           name: FireEVA-macOS
           path: FireEVA-macOS.zip
-     
+          if-no-files-found: error
+
   release:
     name: Publish Release
     needs: build
@@ -79,4 +88,3 @@ jobs:
             dist/FireEVA.exe
             dist/FireEVA-macOS.zip
           generate_release_notes: true
-
