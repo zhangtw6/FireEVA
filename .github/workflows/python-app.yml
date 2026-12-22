@@ -37,13 +37,12 @@ jobs:
       - name: Build Windows application
         if: runner.os == 'Windows'
         run: |
-          python -m PyInstaller --noconfirm --clean --windowed --name FireEVA main.py
-          Compress-Archive -Path dist/FireEVA -DestinationPath FireEVA-Windows.zip
+          python -m PyInstaller --noconfirm --clean --onefile --windowed --name FireEVA main.py
 
       - name: Build macOS application
         if: runner.os == 'macOS'
         run: |
-          python -m PyInstaller --noconfirm --clean --windowed --name FireEVA main.py
+          python -m PyInstaller --noconfirm --clean --onefile --windowed --name FireEVA main.py
           ditto -c -k --sequesterRsrc --keepParent dist/FireEVA.app FireEVA-macOS.zip
 
       - name: Upload Windows build
@@ -51,7 +50,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: FireEVA-Windows
-          path: FireEVA-Windows.zip
+          path: dist/FireEVA.exe
 
       - name: Upload macOS build
         if: runner.os == 'macOS'
@@ -77,7 +76,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            dist/FireEVA-Windows.zip
+            dist/FireEVA.exe
             dist/FireEVA-macOS.zip
           generate_release_notes: true
 
