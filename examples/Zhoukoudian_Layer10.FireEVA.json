@@ -1,0 +1,1155 @@
+{
+  "metadata": {
+    "title": "Zhoukoudian · Published evidence",
+    "site": "Locality 1",
+    "context": "Layer 10",
+    "notes": "Layer 10 spans multiple episodes. Coverage is incomplete. Assigned IDs use the first reporting year. Each sample record represents an individual sample, a subset or an assemblage. Counts are descriptive only. For bone subsets, sample_count is the collection size, subset_count the number selected by colour, examined_count the number tested for burning, and positive_count the number confirmed by testing. Null means unreported or not applicable.",
+    "schema_version": "FireEVA/5.0",
+    "coverage": {},
+    "c_support_notes": {
+      "C_N": "",
+      "C_E": "",
+      "C_L": "",
+      "C_H": ""
+    },
+    "diagram_order": {
+      "records": {
+        "mode": "by_group",
+        "custom": []
+      },
+      "samples": {
+        "mode": "automatic",
+        "custom": []
+      }
+    }
+  },
+  "groups": [
+    {
+      "authors": "Guo, S., Zhou, S., Meng, W., Zhang, P., Sun, S., Hao, X., Liu, S., Zhang, F., Hu, R., & Liu, J.",
+      "citation": "Guo et al. (1980)",
+      "full_citation": "Guo, S., Zhou, S., Meng, W., Zhang, P., Sun, S., Hao, X., Liu, S., Zhang, F., Hu, R., & Liu, J. (1980). Liebian jingjifa ceding Beijing yuanren de niandai [Fission track dating of Peking Man]. Chinese Science Bulletin, 25(24), 1137–1139. https://doi.org/10.1360/csb1980-25-24-1137",
+      "title": "Fission track dating of Peking Man\n裂变径迹法测定北京猿人的年代",
+      "reference": "10.1360/csb1980-25-24-1137",
+      "year": "1980",
+      "id": "a0f0d31a-b5c3-5cf1-8522-399c01309a8e",
+      "full_id": "Guo et al. (1980)",
+      "short_id": "G01",
+      "notes": "",
+      "sample_ids": [
+        "a9c7cd20-1df3-5e8b-9d7e-15754640e1af"
+      ]
+    },
+    {
+      "authors": "Liu, S., Zhang, F., Hu, R., Liu, J., Zhou, S., Meng, W., Zhang, P., Sun, S., & Hao, X.",
+      "citation": "Liu et al. (1985)",
+      "full_citation": "Liu, S., Zhang, F., Hu, R., Liu, J., Zhou, S., Meng, W., Zhang, P., Sun, S., & Hao, X. (1985). Liebian jingjifa zai Beijing yuanren niandai ceding zhong de yingyong [The application of fission track in dating Peking Man’s age]. In R. Wu, M. Ren, X. Zhu, Z. Yang, C. Hu, Z. Kong, Y. Xie, & S. Zhao (Eds.), Beijing yuanren yizhi zonghe yanjiu [Multi-disciplinary study of the Peking Man site at Zhoukoudian] (pp. 241–245). Science Press.",
+      "title": "The application of fission track in dating Peking Man’s age\n裂变径迹法在北京猿人年代测定中的应用",
+      "reference": "https://cir.nii.ac.jp/crid/1971712334807220617",
+      "year": "1985",
+      "id": "ed50d9b2-b6f6-5b4a-9fde-34d15b46ac3a",
+      "full_id": "Liu et al. (1985)",
+      "short_id": "G02",
+      "notes": "Book record (13031·2799). Contributor lists follow the supplied entry.",
+      "sample_ids": [
+        "a9c7cd20-1df3-5e8b-9d7e-15754640e1af"
+      ]
+    },
+    {
+      "authors": "Guo, S., Liu, S., Sun, S., Zhang, F., Zhou, S., Hao, X., Hu, R., Meng, W., Zhang, P., & Liu, J.",
+      "citation": "Guo et al. (1991)",
+      "full_citation": "Guo, S., Liu, S., Sun, S., Zhang, F., Zhou, S., Hao, X., Hu, R., Meng, W., Zhang, P., & Liu, J. (1991). Beijing yuanren yizhi di si ceng liebian jingjifa niandai ceding [Fission track dating of 4th layer of the Peking Man Site]. Acta Anthropologica Sinica, 10(1), 73–77.",
+      "title": "Fission track dating of 4th layer of the Peking Man Site\n北京猿人遗址第四层裂变径迹法年代测定",
+      "reference": "https://www.anthropol.ac.cn/CN/Y1991/V10/I01/73",
+      "year": "1991",
+      "id": "9f3a0455-20db-53d6-830c-9e822fbddf76",
+      "full_id": "Guo et al. (1991)",
+      "short_id": "G03",
+      "notes": "Only the recalculated Layer 10 age is used here.",
+      "sample_ids": [
+        "a9c7cd20-1df3-5e8b-9d7e-15754640e1af"
+      ]
+    },
+    {
+      "authors": "Weiner, S., Xu, Q., Goldberg, P., Liu, J., & Bar-Yosef, O.",
+      "citation": "Weiner et al. (1998)",
+      "full_citation": "Weiner, S., Xu, Q., Goldberg, P., Liu, J., & Bar-Yosef, O. (1998). Evidence for the use of fire at Zhoukoudian, China. Science, 281(5374), 251–253. https://doi.org/10.1126/science.281.5374.251",
+      "title": "Evidence for the use of fire at Zhoukoudian, China",
+      "reference": "10.1126/science.281.5374.251",
+      "year": "1998",
+      "id": "52dad66b-050f-5395-b471-b161b981f856",
+      "full_id": "Weiner et al. (1998)",
+      "short_id": "G04",
+      "notes": "",
+      "sample_ids": [
+        "483e7cc7-6196-50cc-b2d1-a204785a2d9b",
+        "3bbcbe9f-2d85-520e-9267-8de0b0e3e8a1",
+        "cecf4860-5e0d-59ef-b6d8-52a485a7f856",
+        "a8e835e2-6430-57e3-a1b3-442441ca3c27"
+      ]
+    },
+    {
+      "authors": "Guo, S.",
+      "citation": "Guo (1998)",
+      "full_citation": "Guo, S. (1998). Zhoukoudian Beijing yuanren yonghuo he cunzai huijin de liebian jingji zhengju [Fission-track evidence for fire use and the presence of ash at the Peking Man Site, Zhoukoudian]. Acta Anthropologica Sinica, 17(4), 325–326.",
+      "title": "Fission-track evidence for fire use and the presence of ash at the Peking Man Site, Zhoukoudian\n周口店北京猿人用火和存在灰烬的裂变径迹证据",
+      "reference": "https://www.anthropol.ac.cn/CN/Y1998/V17/I04/317",
+      "year": "1998",
+      "id": "3210b19b-0d41-583f-b8a9-426461db034a",
+      "full_id": "Guo (1998)",
+      "short_id": "G05",
+      "notes": "",
+      "sample_ids": [
+        "a9c7cd20-1df3-5e8b-9d7e-15754640e1af"
+      ]
+    },
+    {
+      "authors": "Liu, Z., Zhou, C., & Huang, Q.",
+      "citation": "Liu et al. (1998)",
+      "full_citation": "Liu, Z., Zhou, C., & Huang, Q. (1998). Guanyu Zhoukoudian di 1 didian Beijing ren de yonghuo: Cong dongxue dimao yu chenji fenxi [On the use of fire by Peking Man at Zhoukoudian Locality 1: Evidence from cave geomorphology and sedimentation]. Acta Anthropologica Sinica, 17(4), 327–329.",
+      "title": "On the use of fire by Peking Man at Zhoukoudian Locality 1: Evidence from cave geomorphology and sedimentation\n关于周口店第1地点北京人的用火——从洞穴地貌与沉积分析",
+      "reference": "https://www.anthropol.ac.cn/CN/Y1998/V17/I04/317",
+      "year": "1998",
+      "id": "f1cd84a5-e049-5b16-bfbc-d514ae940867",
+      "full_id": "Liu et al. (1998)",
+      "short_id": "G06",
+      "notes": "",
+      "sample_ids": [
+        "d4c4e017-e5f5-5fa0-b111-67d44caeb11f",
+        "502ee77c-2ec9-5e63-963f-3f9a2717bc92"
+      ]
+    },
+    {
+      "authors": "Goldberg, P., Weiner, S., Bar-Yosef, O., Xu, Q., & Liu, J.",
+      "citation": "Goldberg et al. (2001)",
+      "full_citation": "Goldberg, P., Weiner, S., Bar-Yosef, O., Xu, Q., & Liu, J. (2001). Site formation processes at Zhoukoudian, China. Journal of Human Evolution, 41(5), 483–530. https://doi.org/10.1006/jhev.2001.0498",
+      "title": "Site formation processes at Zhoukoudian, China",
+      "reference": "10.1006/jhev.2001.0498",
+      "year": "2001",
+      "id": "d9352e2c-9c08-59cc-8315-b32696db1425",
+      "full_id": "Goldberg et al. (2001)",
+      "short_id": "G07",
+      "notes": "",
+      "sample_ids": [
+        "54bef403-61bd-50aa-af31-6d97fede6fc4"
+      ]
+    },
+    {
+      "authors": "Shen, C., Yi, W., Yang, Y., Sun, Y., Jin, C., Liu, T., & Cai, B.",
+      "citation": "Shen et al. (2004)",
+      "full_citation": "Shen, C., Yi, W., Yang, Y., Sun, Y., Jin, C., Liu, T., & Cai, B. (2004). Concentrations of “elemental carbon” in samples from the Peking Man Site at Zhoukoudian and the possibility of their application in the development of evidence for the use of fire by humans. Chinese Science Bulletin, 49(6), 612–616. https://doi.org/10.1360/03wd0209",
+      "title": "Concentrations of “elemental carbon” in samples from the Peking Man Site at Zhoukoudian and the possibility of their application in the development of evidence for the use of fire by humans",
+      "reference": "10.1360/03wd0209",
+      "year": "2004",
+      "id": "e5107543-e042-5437-bb70-4519b5bbe148",
+      "full_id": "Shen et al. (2004)",
+      "short_id": "G08",
+      "notes": "EC values follow the % heading in Hu et al. (2019), Table 3. The text uses ‰. No conversion applied.",
+      "sample_ids": [
+        "09082912-1e63-5c9c-9216-b5eeb856a4b3",
+        "4533cc2c-c505-590f-89de-f8247921bb50",
+        "e5c7720d-dd0e-5528-8825-b2304c94d463",
+        "d8934d93-fba4-57e1-9742-06a381a8e857"
+      ]
+    },
+    {
+      "authors": "Gao, X., Zhang, S., Zhang, Y., & Chen, F.",
+      "citation": "Gao et al. (2017)",
+      "full_citation": "Gao, X., Zhang, S., Zhang, Y., & Chen, F. (2017). Evidence of hominin use and maintenance of fire at Zhoukoudian. Current Anthropology, 58(S16), S267–S277. https://doi.org/10.1086/692501",
+      "title": "Evidence of hominin use and maintenance of fire at Zhoukoudian",
+      "reference": "10.1086/692501",
+      "year": "2017",
+      "id": "89084c72-b73d-59a2-84a1-2becf58a8240",
+      "full_id": "Gao et al. (2017)",
+      "short_id": "G09",
+      "notes": "",
+      "sample_ids": [
+        "a9c7cd20-1df3-5e8b-9d7e-15754640e1af",
+        "483e7cc7-6196-50cc-b2d1-a204785a2d9b",
+        "09082912-1e63-5c9c-9216-b5eeb856a4b3",
+        "4533cc2c-c505-590f-89de-f8247921bb50",
+        "e5c7720d-dd0e-5528-8825-b2304c94d463",
+        "d8934d93-fba4-57e1-9742-06a381a8e857"
+      ]
+    },
+    {
+      "authors": "Hu, Y., Zhou, B., Pang, Y., & Xu, X.",
+      "citation": "Hu et al. (2019)",
+      "full_citation": "Hu, Y., Zhou, B., Pang, Y., & Xu, X. (2019). Gu renlei yonghuo yanjiu ji qi jinzhan [A review of study methods and progress on hominid use of fire]. Quaternary Sciences, 39(1), 240–257. https://doi.org/10.11928/j.issn.1001-7410.2019.01.22",
+      "title": "A review of study methods and progress on hominid use of fire\n古人类用火研究及其进展",
+      "reference": "10.11928/j.issn.1001-7410.2019.01.22",
+      "year": "2019",
+      "id": "45b61810-0e97-5850-9ef5-68be2667cb8f",
+      "full_id": "Hu et al. (2019)",
+      "short_id": "G10",
+      "notes": "Table 3 reproduces Shen et al. (2004). Its % heading differs from ‰ in the text.",
+      "sample_ids": [
+        "09082912-1e63-5c9c-9216-b5eeb856a4b3",
+        "4533cc2c-c505-590f-89de-f8247921bb50",
+        "e5c7720d-dd0e-5528-8825-b2304c94d463",
+        "d8934d93-fba4-57e1-9742-06a381a8e857"
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "id": "a9c7cd20-1df3-5e8b-9d7e-15754640e1af",
+      "full_id": "Sample 01 (1980)",
+      "short_id": "S01",
+      "material": "Sphene from presumed ash",
+      "site": "Zhoukoudian Locality 1",
+      "layer": "Layer 10",
+      "position": "Gezitang, 1978",
+      "notes": "Provenience from Guo (1998).",
+      "included_in_context": true,
+      "sublayer": "",
+      "excavation_unit": "Gezitang",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "",
+      "event_id": "",
+      "record_type": "assemblage",
+      "sample_count": null,
+      "subset_count": null,
+      "examined_count": null,
+      "positive_count": null
+    },
+    {
+      "id": "483e7cc7-6196-50cc-b2d1-a204785a2d9b",
+      "full_id": "Sample 02 (1998)",
+      "short_id": "S02",
+      "material": "Macrofaunal bone",
+      "site": "Zhoukoudian Locality 1",
+      "layer": "Layer 10",
+      "position": "Cleaned section, 1996–1997",
+      "notes": "Five fragments had uniformly black or grey fractures. The IR results support burning in this subset. No separate IR count is given.",
+      "included_in_context": true,
+      "sublayer": "Mainly upper unit (assemblage)",
+      "excavation_unit": "",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "",
+      "event_id": "",
+      "record_type": "subset",
+      "sample_count": 42,
+      "subset_count": 5,
+      "examined_count": null,
+      "positive_count": null
+    },
+    {
+      "id": "3bbcbe9f-2d85-520e-9267-8de0b0e3e8a1",
+      "full_id": "Sample 03 (1998)",
+      "short_id": "S03",
+      "material": "Microfaunal bone",
+      "site": "Zhoukoudian Locality 1",
+      "layer": "Layer 10",
+      "position": "Cleaned section, 1996–1997",
+      "notes": "Seven uniformly black fragments. Only the tested fragment is assessed as burned. Individual coordinates unavailable.",
+      "included_in_context": true,
+      "sublayer": "Mainly upper unit (assemblage)",
+      "excavation_unit": "",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "",
+      "event_id": "",
+      "record_type": "subset",
+      "sample_count": 278,
+      "subset_count": 7,
+      "examined_count": 1,
+      "positive_count": 1
+    },
+    {
+      "id": "cecf4860-5e0d-59ef-b6d8-52a485a7f856",
+      "full_id": "Sample 04 (1998)",
+      "short_id": "S04",
+      "material": "Sediment tested for ash",
+      "site": "Zhoukoudian Locality 1",
+      "layer": "Layer 10",
+      "position": "Exposed section",
+      "notes": "",
+      "included_in_context": true,
+      "sublayer": "Upper unit",
+      "excavation_unit": "",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "",
+      "event_id": "",
+      "record_type": "assemblage",
+      "sample_count": null,
+      "subset_count": null,
+      "examined_count": null,
+      "positive_count": null
+    },
+    {
+      "id": "a8e835e2-6430-57e3-a1b3-442441ca3c27",
+      "full_id": "Sample 05 (1998)",
+      "short_id": "S05",
+      "material": "Laminated silt and clay",
+      "site": "Zhoukoudian Locality 1",
+      "layer": "Layer 10",
+      "position": "Exposed section",
+      "notes": "",
+      "included_in_context": true,
+      "sublayer": "Lower unit",
+      "excavation_unit": "",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "",
+      "event_id": "",
+      "record_type": "assemblage",
+      "sample_count": null,
+      "subset_count": null,
+      "examined_count": null,
+      "positive_count": null
+    },
+    {
+      "id": "d4c4e017-e5f5-5fa0-b111-67d44caeb11f",
+      "full_id": "Sample 06 (1998)",
+      "short_id": "S06",
+      "material": "Laminated sediment",
+      "site": "Zhoukoudian Locality 1",
+      "layer": "Layer 10",
+      "position": "West profile",
+      "notes": "",
+      "included_in_context": true,
+      "sublayer": "6",
+      "excavation_unit": "Western wall",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "Sublayer thickness 3–12 cm. Depth unknown.",
+      "event_id": "",
+      "record_type": "assemblage",
+      "sample_count": null,
+      "subset_count": null,
+      "examined_count": null,
+      "positive_count": null
+    },
+    {
+      "id": "502ee77c-2ec9-5e63-963f-3f9a2717bc92",
+      "full_id": "Sample 07 (1998)",
+      "short_id": "S07",
+      "material": "Silt",
+      "site": "Zhoukoudian Locality 1",
+      "layer": "Layer 10",
+      "position": "West profile",
+      "notes": "",
+      "included_in_context": true,
+      "sublayer": "3",
+      "excavation_unit": "Western wall",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "Sublayer thickness 6–10 cm. Depth unknown.",
+      "event_id": "",
+      "record_type": "assemblage",
+      "sample_count": null,
+      "subset_count": null,
+      "examined_count": null,
+      "positive_count": null
+    },
+    {
+      "id": "54bef403-61bd-50aa-af31-6d97fede6fc4",
+      "full_id": "97-66",
+      "short_id": "S08",
+      "material": "Weakly bedded sediment",
+      "site": "Zhoukoudian Locality 1",
+      "layer": "Layer 10",
+      "position": "West profile, north end",
+      "notes": "Fig. 11 illustrates 97-66. No match to the bone or EC series is assumed.",
+      "included_in_context": true,
+      "sublayer": "Upper unit",
+      "excavation_unit": "",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "",
+      "event_id": "",
+      "record_type": "individual",
+      "sample_count": 1,
+      "subset_count": null,
+      "examined_count": null,
+      "positive_count": null
+    },
+    {
+      "id": "09082912-1e63-5c9c-9216-b5eeb856a4b3",
+      "full_id": "ZKD1",
+      "short_id": "S09",
+      "material": "Reddish-brown soil",
+      "site": "Zhoukoudian Locality 1",
+      "layer": "Layer 10",
+      "position": "West profile",
+      "notes": "",
+      "included_in_context": true,
+      "sublayer": "Lower",
+      "excavation_unit": "",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "",
+      "event_id": "",
+      "record_type": "individual",
+      "sample_count": 1,
+      "subset_count": null,
+      "examined_count": null,
+      "positive_count": null
+    },
+    {
+      "id": "4533cc2c-c505-590f-89de-f8247921bb50",
+      "full_id": "ZKD2",
+      "short_id": "S10",
+      "material": "Reddish-brown sandy clay",
+      "site": "Zhoukoudian Locality 1",
+      "layer": "Layer 10",
+      "position": "Middle Layer 10",
+      "notes": "",
+      "included_in_context": true,
+      "sublayer": "Middle",
+      "excavation_unit": "",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "",
+      "event_id": "",
+      "record_type": "individual",
+      "sample_count": 1,
+      "subset_count": null,
+      "examined_count": null,
+      "positive_count": null
+    },
+    {
+      "id": "e5c7720d-dd0e-5528-8825-b2304c94d463",
+      "full_id": "ZKD3",
+      "short_id": "S11",
+      "material": "Reddish-brown sandy clay",
+      "site": "Zhoukoudian Locality 1",
+      "layer": "Layer 10",
+      "position": "Middle Layer 10",
+      "notes": "",
+      "included_in_context": true,
+      "sublayer": "Middle",
+      "excavation_unit": "",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "",
+      "event_id": "",
+      "record_type": "individual",
+      "sample_count": 1,
+      "subset_count": null,
+      "examined_count": null,
+      "positive_count": null
+    },
+    {
+      "id": "d8934d93-fba4-57e1-9742-06a381a8e857",
+      "full_id": "ZKD4",
+      "short_id": "S12",
+      "material": "Reddish-brown sandy clay",
+      "site": "Outside the cave",
+      "layer": "External reference",
+      "position": "Outside cave entrance",
+      "notes": "External control.",
+      "included_in_context": false,
+      "sublayer": "",
+      "excavation_unit": "",
+      "depth_elevation": "",
+      "feature_id": "",
+      "provenience_notes": "",
+      "event_id": "",
+      "record_type": "individual",
+      "sample_count": 1,
+      "subset_count": null,
+      "examined_count": null,
+      "positive_count": null
+    }
+  ],
+  "specimens": [
+    {
+      "id": "32b56972-3ccf-5423-80e5-698b7acf2d0c",
+      "sample_id": "a9c7cd20-1df3-5e8b-9d7e-15754640e1af",
+      "full_id": "Specimen 01 (1980)",
+      "short_id": "P01",
+      "description": "Separated sphene grains",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    },
+    {
+      "id": "e5b80c79-8113-5c21-a329-c9e3cc761dba",
+      "sample_id": "483e7cc7-6196-50cc-b2d1-a204785a2d9b",
+      "full_id": "Specimen 02 (1998)",
+      "short_id": "P02",
+      "description": "Black or grey fractures (5 of 42)",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    },
+    {
+      "id": "33538815-0660-56dc-9aed-e05a6b6143e4",
+      "sample_id": "3bbcbe9f-2d85-520e-9267-8de0b0e3e8a1",
+      "full_id": "Specimen 03 (1998)",
+      "short_id": "P03",
+      "description": "One tested fragment from 7 black bones (278 total)",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    },
+    {
+      "id": "fae4a72c-98c6-5971-9d76-b4e1e5b01caa",
+      "sample_id": "cecf4860-5e0d-59ef-b6d8-52a485a7f856",
+      "full_id": "Specimen 04 (1998)",
+      "short_id": "P04",
+      "description": "Upper-unit sediment",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    },
+    {
+      "id": "0975ea4b-e633-57a4-8eb8-0d0a2147047a",
+      "sample_id": "a8e835e2-6430-57e3-a1b3-442441ca3c27",
+      "full_id": "Specimen 05 (1998)",
+      "short_id": "P05",
+      "description": "Organic-rich laminae",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    },
+    {
+      "id": "5010e424-910b-53b3-b77d-6bf790f947b7",
+      "sample_id": "d4c4e017-e5f5-5fa0-b111-67d44caeb11f",
+      "full_id": "Specimen 06 (1998)",
+      "short_id": "P06",
+      "description": "Reported ash and burned bone",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    },
+    {
+      "id": "45449af0-69a2-5cb3-a0d9-3bca0c97c06d",
+      "sample_id": "502ee77c-2ec9-5e63-963f-3f9a2717bc92",
+      "full_id": "Specimen 07 (1998)",
+      "short_id": "P07",
+      "description": "Reported black ash",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    },
+    {
+      "id": "78506431-3c4c-58d5-a8e7-75cc0d5de49f",
+      "sample_id": "54bef403-61bd-50aa-af31-6d97fede6fc4",
+      "full_id": "Specimen 08 (2001)",
+      "short_id": "P08",
+      "description": "Thin section (Fig. 11)",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    },
+    {
+      "id": "4830f756-f66a-56ef-8ccd-5cfbb46ac9f2",
+      "sample_id": "09082912-1e63-5c9c-9216-b5eeb856a4b3",
+      "full_id": "Specimen 09 (2004)",
+      "short_id": "P09",
+      "description": "Lower Layer 10",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    },
+    {
+      "id": "f6a52c04-6e74-5fbe-ae6f-88583a8e8e8a",
+      "sample_id": "4533cc2c-c505-590f-89de-f8247921bb50",
+      "full_id": "Specimen 10 (2004)",
+      "short_id": "P10",
+      "description": "Middle Layer 10",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    },
+    {
+      "id": "040e85c8-9dd2-5d21-9bc6-c89df1d3d939",
+      "sample_id": "e5c7720d-dd0e-5528-8825-b2304c94d463",
+      "full_id": "Specimen 11 (2004)",
+      "short_id": "P11",
+      "description": "Middle Layer 10",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    },
+    {
+      "id": "26ad9681-42f8-506e-8bad-f046a8d906aa",
+      "sample_id": "d8934d93-fba4-57e1-9742-06a381a8e857",
+      "full_id": "Specimen 12 (2004)",
+      "short_id": "P12",
+      "description": "Layer 10 equivalent",
+      "position": "",
+      "notes": "",
+      "is_default": false
+    }
+  ],
+  "observations": [
+    {
+      "key": "O001",
+      "id": "761c51f0-b8d7-5780-aadc-dbeeb93c5833",
+      "sample_id": "a9c7cd20-1df3-5e8b-9d7e-15754640e1af",
+      "group_id": "a0f0d31a-b5c3-5cf1-8522-399c01309a8e",
+      "specimen_id": "32b56972-3ccf-5423-80e5-698b7acf2d0c",
+      "method": "Fission-track dating",
+      "method_abbreviation": "",
+      "source_observation_id": "",
+      "result": "Sphene age of 462 ± 45 ka.",
+      "assessments": {},
+      "published_interpretation": "Annealing attributed to heating.",
+      "justification": "Annealing alone cannot identify combustion.",
+      "reference": "",
+      "use_in_inference": false,
+      "exclusion_reason": "Same grains as the revised estimate.",
+      "role": "original"
+    },
+    {
+      "key": "O002",
+      "id": "ab23b410-b20b-5304-983b-f5b3de0c8558",
+      "sample_id": "a9c7cd20-1df3-5e8b-9d7e-15754640e1af",
+      "group_id": "ed50d9b2-b6f6-5b4a-9fde-34d15b46ac3a",
+      "specimen_id": "32b56972-3ccf-5423-80e5-698b7acf2d0c",
+      "method": "Fission-track dating",
+      "method_abbreviation": "",
+      "source_observation_id": "761c51f0-b8d7-5780-aadc-dbeeb93c5833",
+      "result": "Discussion of fission-track dating at Zhoukoudian.",
+      "assessments": {},
+      "published_interpretation": "",
+      "justification": "No independent Layer 10 measurement.",
+      "reference": "",
+      "use_in_inference": false,
+      "exclusion_reason": "Earlier dating result.",
+      "role": "reinterpretation"
+    },
+    {
+      "key": "O003",
+      "id": "0f057afc-2ecf-5aa2-a237-fb5f52f15569",
+      "sample_id": "a9c7cd20-1df3-5e8b-9d7e-15754640e1af",
+      "group_id": "9f3a0455-20db-53d6-830c-9e822fbddf76",
+      "specimen_id": "32b56972-3ccf-5423-80e5-698b7acf2d0c",
+      "method": "Fission-track dating",
+      "method_abbreviation": "",
+      "source_observation_id": "",
+      "result": "Revised age of 452 ± 44 ka.",
+      "assessments": {
+        "T": {
+          "status": "unresolved",
+          "compatible": [
+            "T_N",
+            "T_C"
+          ]
+        }
+      },
+      "published_interpretation": "Annealing attributed to fire.",
+      "justification": "The revised constant changes the age. The heat source remains uncertain.",
+      "reference": "Discussion, footnote on Layer 10",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "original"
+    },
+    {
+      "key": "O004",
+      "id": "e982f683-e914-5573-bac6-f616dd51629f",
+      "sample_id": "a9c7cd20-1df3-5e8b-9d7e-15754640e1af",
+      "group_id": "3210b19b-0d41-583f-b8a9-426461db034a",
+      "specimen_id": "32b56972-3ccf-5423-80e5-698b7acf2d0c",
+      "method": "Sphene separation, etching and microscopy",
+      "method_abbreviation": "",
+      "source_observation_id": "761c51f0-b8d7-5780-aadc-dbeeb93c5833",
+      "result": "Annealed sphene grains (0.05–0.3 mm) from Gezitang.",
+      "assessments": {},
+      "published_interpretation": "Heating attributed to hominin fire use.",
+      "justification": "Reassessment of the dated grains.",
+      "reference": "pp. 325–326",
+      "use_in_inference": false,
+      "exclusion_reason": "Retrospective account.",
+      "role": "reinterpretation"
+    },
+    {
+      "key": "O005",
+      "id": "fee2d6a6-b17c-5605-82c4-cb1488b1c13b",
+      "sample_id": "483e7cc7-6196-50cc-b2d1-a204785a2d9b",
+      "group_id": "52dad66b-050f-5395-b471-b161b981f856",
+      "specimen_id": "e5b80c79-8113-5c21-a329-c9e3cc761dba",
+      "method": "Macroscopy and infrared spectroscopy",
+      "method_abbreviation": "",
+      "source_observation_id": "",
+      "result": "Five of 42 fragments had uniformly black or grey fracture surfaces. Infrared spectra indicated burned organics in the dark subset and oxides in tested surface spots on other bones.",
+      "assessments": {
+        "T": {
+          "status": "selected",
+          "value": "T_C"
+        },
+        "D": {
+          "status": "unresolved",
+          "compatible": [
+            "D_E",
+            "D_R",
+            "D_P"
+          ]
+        },
+        "H": {
+          "status": "unresolved",
+          "compatible": [
+            "H_N",
+            "H_H"
+          ]
+        }
+      },
+      "published_interpretation": "Burning distinguished from oxide staining.",
+      "justification": "Burning is supported for the subset only. The place of burning is unknown.",
+      "reference": "pp. 251–252, Fig. 2",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "original"
+    },
+    {
+      "key": "O006",
+      "id": "df6f5ed7-3a7b-5dab-9848-9d9b77395674",
+      "sample_id": "483e7cc7-6196-50cc-b2d1-a204785a2d9b",
+      "group_id": "52dad66b-050f-5395-b471-b161b981f856",
+      "specimen_id": "e5b80c79-8113-5c21-a329-c9e3cc761dba",
+      "method": "Spatial association",
+      "method_abbreviation": "",
+      "source_observation_id": "",
+      "result": "Quartzite artifacts and bones occurred in the upper unit.",
+      "assessments": {
+        "H": {
+          "status": "unresolved",
+          "compatible": [
+            "H_N",
+            "H_H"
+          ]
+        }
+      },
+      "published_interpretation": "Possible cultural association.",
+      "justification": "Shared stratigraphy alone cannot link hominins to burning.",
+      "reference": "pp. 252–253",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "original"
+    },
+    {
+      "key": "O007",
+      "id": "75990fab-5751-56af-a5bd-f6c11472576e",
+      "sample_id": "3bbcbe9f-2d85-520e-9267-8de0b0e3e8a1",
+      "group_id": "52dad66b-050f-5395-b471-b161b981f856",
+      "specimen_id": "33538815-0660-56dc-9aed-e05a6b6143e4",
+      "method": "Macroscopy and infrared spectroscopy",
+      "method_abbreviation": "",
+      "source_observation_id": "",
+      "result": "Seven of 278 bones were uniformly black. The single fragment tested was confirmed burned.",
+      "assessments": {
+        "T": {
+          "status": "selected",
+          "value": "T_C"
+        },
+        "D": {
+          "status": "unresolved",
+          "compatible": [
+            "D_E",
+            "D_R",
+            "D_P"
+          ]
+        },
+        "H": {
+          "status": "unresolved",
+          "compatible": [
+            "H_N",
+            "H_H"
+          ]
+        }
+      },
+      "published_interpretation": "The other six may also be burned.",
+      "justification": "Only the tested fragment supports burning. The other six remain unconfirmed.",
+      "reference": "p. 251",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "original"
+    },
+    {
+      "key": "O008",
+      "id": "362f34a3-f574-564a-a4e5-767f2779787f",
+      "sample_id": "cecf4860-5e0d-59ef-b6d8-52a485a7f856",
+      "group_id": "52dad66b-050f-5395-b471-b161b981f856",
+      "specimen_id": "fae4a72c-98c6-5971-9d76-b4e1e5b01caa",
+      "method": "Field and mineralogical analysis",
+      "method_abbreviation": "",
+      "source_observation_id": "",
+      "result": "No ash minerals identified. No charcoal reported in the field.",
+      "assessments": {
+        "T": {
+          "status": "unresolved",
+          "compatible": [
+            "T_N",
+            "T_C"
+          ]
+        }
+      },
+      "published_interpretation": "No clear evidence of an intact hearth.",
+      "justification": "Preservation and sampling limit this negative result.",
+      "reference": "pp. 252–253",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "negative"
+    },
+    {
+      "key": "O009",
+      "id": "329e5d10-0e47-587e-8a05-545b7c8a0abb",
+      "sample_id": "a8e835e2-6430-57e3-a1b3-442441ca3c27",
+      "group_id": "52dad66b-050f-5395-b471-b161b981f856",
+      "specimen_id": "0975ea4b-e633-57a4-8eb8-0d0a2147047a",
+      "method": "Sedimentology",
+      "method_abbreviation": "",
+      "source_observation_id": "",
+      "result": "Fine laminae of silt, clay and organic matter.",
+      "assessments": {},
+      "published_interpretation": "Low-energy water deposition.",
+      "justification": "Lower-unit bedding cannot resolve upper-unit bone deposition.",
+      "reference": "pp. 252–253, Fig. 3",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "original"
+    },
+    {
+      "key": "O010",
+      "id": "a22319d4-9264-5f93-9c67-cd85119188aa",
+      "sample_id": "d4c4e017-e5f5-5fa0-b111-67d44caeb11f",
+      "group_id": "f1cd84a5-e049-5b16-bfbc-d514ae940867",
+      "specimen_id": "5010e424-910b-53b3-b77d-6bf790f947b7",
+      "method": "Profile description",
+      "method_abbreviation": "",
+      "source_observation_id": "",
+      "result": "Black and reddish-brown ash, burned bones and ash fragments were reported in beds.",
+      "assessments": {
+        "T": {
+          "status": "unresolved",
+          "compatible": [
+            "T_N",
+            "T_C"
+          ]
+        }
+      },
+      "published_interpretation": "Water reworking and possible human activity.",
+      "justification": "The field description alone cannot confirm combustion.",
+      "reference": "p. 328, west profile",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "original"
+    },
+    {
+      "key": "O011",
+      "id": "481a597d-665b-59cb-9013-e746c6521e47",
+      "sample_id": "502ee77c-2ec9-5e63-963f-3f9a2717bc92",
+      "group_id": "f1cd84a5-e049-5b16-bfbc-d514ae940867",
+      "specimen_id": "45449af0-69a2-5cb3-a0d9-3bca0c97c06d",
+      "method": "Profile description",
+      "method_abbreviation": "",
+      "source_observation_id": "",
+      "result": "Black ash was reported in silt.",
+      "assessments": {
+        "T": {
+          "status": "unresolved",
+          "compatible": [
+            "T_N",
+            "T_C"
+          ]
+        }
+      },
+      "published_interpretation": "Water reworking and possible human activity.",
+      "justification": "The field description alone cannot confirm combustion.",
+      "reference": "p. 328, west profile",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "original"
+    },
+    {
+      "key": "O012",
+      "id": "13b3b8d7-dd56-5df5-a96d-186260d939f1",
+      "sample_id": "54bef403-61bd-50aa-af31-6d97fede6fc4",
+      "group_id": "d9352e2c-9c08-59cc-8315-b32696db1425",
+      "specimen_id": "78506431-3c4c-58d5-a8e7-75cc0d5de49f",
+      "method": "Sediment micromorphology",
+      "method_abbreviation": "",
+      "source_observation_id": "",
+      "result": "Weak bedding in 97-66. Clay aggregates and coprolite fragments occur in the upper unit.",
+      "assessments": {},
+      "published_interpretation": "Possible biological disturbance.",
+      "justification": "No direct link to a specific burned bone.",
+      "reference": "pp. 496–497, Fig. 11 and Appendix 2",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "original"
+    },
+    {
+      "key": "O013",
+      "id": "47fd044b-4ef2-58d7-9dbd-2af8c48b9b87",
+      "sample_id": "09082912-1e63-5c9c-9216-b5eeb856a4b3",
+      "group_id": "e5107543-e042-5437-bb70-4519b5bbe148",
+      "specimen_id": "4830f756-f66a-56ef-8ccd-5cfbb46ac9f2",
+      "method": "Elemental carbon analysis",
+      "method_abbreviation": "EC",
+      "source_observation_id": "",
+      "result": "EC 3.88% (unit disputed).",
+      "assessments": {
+        "T": {
+          "status": "unresolved",
+          "compatible": [
+            "T_N",
+            "T_C"
+          ]
+        }
+      },
+      "published_interpretation": "Layer 10 enriched relative to controls.",
+      "justification": "Origin and place of burning unresolved.",
+      "reference": "ZKD1 via Hu et al. (2019), Table 3",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "original"
+    },
+    {
+      "key": "O014",
+      "id": "9cbb91af-1fce-5618-8927-736f384ca665",
+      "sample_id": "4533cc2c-c505-590f-89de-f8247921bb50",
+      "group_id": "e5107543-e042-5437-bb70-4519b5bbe148",
+      "specimen_id": "f6a52c04-6e74-5fbe-ae6f-88583a8e8e8a",
+      "method": "Elemental carbon analysis",
+      "method_abbreviation": "EC",
+      "source_observation_id": "",
+      "result": "EC 1.87% (unit disputed).",
+      "assessments": {
+        "T": {
+          "status": "unresolved",
+          "compatible": [
+            "T_N",
+            "T_C"
+          ]
+        }
+      },
+      "published_interpretation": "Layer 10 enriched relative to controls.",
+      "justification": "Origin and place of burning unresolved.",
+      "reference": "ZKD2 via Hu et al. (2019), Table 3",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "original"
+    },
+    {
+      "key": "O015",
+      "id": "b15c542c-a6c0-57b1-b6ea-249409ed2e8f",
+      "sample_id": "e5c7720d-dd0e-5528-8825-b2304c94d463",
+      "group_id": "e5107543-e042-5437-bb70-4519b5bbe148",
+      "specimen_id": "040e85c8-9dd2-5d21-9bc6-c89df1d3d939",
+      "method": "Elemental carbon analysis",
+      "method_abbreviation": "EC",
+      "source_observation_id": "",
+      "result": "EC 1.11% (unit disputed).",
+      "assessments": {
+        "T": {
+          "status": "unresolved",
+          "compatible": [
+            "T_N",
+            "T_C"
+          ]
+        }
+      },
+      "published_interpretation": "Layer 10 enriched relative to controls.",
+      "justification": "Origin and place of burning unresolved.",
+      "reference": "ZKD3 via Hu et al. (2019), Table 3",
+      "use_in_inference": true,
+      "exclusion_reason": "",
+      "role": "original"
+    },
+    {
+      "key": "O016",
+      "id": "2f831840-93ee-5442-a3ae-683717fd8a57",
+      "sample_id": "d8934d93-fba4-57e1-9742-06a381a8e857",
+      "group_id": "e5107543-e042-5437-bb70-4519b5bbe148",
+      "specimen_id": "26ad9681-42f8-506e-8bad-f046a8d906aa",
+      "method": "Elemental carbon analysis",
+      "method_abbreviation": "EC",
+      "source_observation_id": "",
+      "result": "EC 0.12% (unit disputed).",
+      "assessments": {},
+      "published_interpretation": "Outside-cave comparator.",
+      "justification": "Outside Layer 10.",
+      "reference": "ZKD4 via Hu et al. (2019), Table 3",
+      "use_in_inference": false,
+      "exclusion_reason": "External control.",
+      "role": "original"
+    },
+    {
+      "key": "O017",
+      "id": "2c709f9b-e9dd-5576-a0fd-45567440828e",
+      "sample_id": "a9c7cd20-1df3-5e8b-9d7e-15754640e1af",
+      "group_id": "89084c72-b73d-59a2-84a1-2becf58a8240",
+      "specimen_id": "32b56972-3ccf-5423-80e5-698b7acf2d0c",
+      "method": "Review",
+      "method_abbreviation": "",
+      "source_observation_id": "761c51f0-b8d7-5780-aadc-dbeeb93c5833",
+      "result": "Earlier sphene age and heating interpretation revisited.",
+      "assessments": {},
+      "published_interpretation": "",
+      "justification": "No new grain measurements.",
+      "reference": "Dating history",
+      "use_in_inference": false,
+      "exclusion_reason": "Reused data.",
+      "role": "reuse"
+    },
+    {
+      "key": "O018",
+      "id": "d88810d5-b9f2-59d1-a9c5-3cbd5b201e85",
+      "sample_id": "483e7cc7-6196-50cc-b2d1-a204785a2d9b",
+      "group_id": "89084c72-b73d-59a2-84a1-2becf58a8240",
+      "specimen_id": "e5b80c79-8113-5c21-a329-c9e3cc761dba",
+      "method": "Review",
+      "method_abbreviation": "",
+      "source_observation_id": "fee2d6a6-b17c-5605-82c4-cb1488b1c13b",
+      "result": "Published bone and artifact evidence revisited.",
+      "assessments": {},
+      "published_interpretation": "",
+      "justification": "No new bone analysis.",
+      "reference": "Discussion of Weiner et al. (1998)",
+      "use_in_inference": false,
+      "exclusion_reason": "Reused data.",
+      "role": "reuse"
+    },
+    {
+      "key": "O019",
+      "id": "edca9580-8e12-57dd-9612-180b42ec06fa",
+      "sample_id": "09082912-1e63-5c9c-9216-b5eeb856a4b3",
+      "group_id": "89084c72-b73d-59a2-84a1-2becf58a8240",
+      "specimen_id": "4830f756-f66a-56ef-8ccd-5cfbb46ac9f2",
+      "method": "Review",
+      "method_abbreviation": "",
+      "source_observation_id": "47fd044b-4ef2-58d7-9dbd-2af8c48b9b87",
+      "result": "ZKD1 in the EC comparison.",
+      "assessments": {},
+      "published_interpretation": "Sampling may have been near a hearth.",
+      "justification": "No new EC measurement.",
+      "reference": "Discussion of Shen et al. (2004)",
+      "use_in_inference": false,
+      "exclusion_reason": "Reused data.",
+      "role": "reuse"
+    },
+    {
+      "key": "O020",
+      "id": "0ecc868f-8df0-55d5-a0f6-8784df6b795e",
+      "sample_id": "4533cc2c-c505-590f-89de-f8247921bb50",
+      "group_id": "89084c72-b73d-59a2-84a1-2becf58a8240",
+      "specimen_id": "f6a52c04-6e74-5fbe-ae6f-88583a8e8e8a",
+      "method": "Review",
+      "method_abbreviation": "",
+      "source_observation_id": "9cbb91af-1fce-5618-8927-736f384ca665",
+      "result": "ZKD2 in the EC comparison.",
+      "assessments": {},
+      "published_interpretation": "Sampling may have been near a hearth.",
+      "justification": "No new EC measurement.",
+      "reference": "Discussion of Shen et al. (2004)",
+      "use_in_inference": false,
+      "exclusion_reason": "Reused data.",
+      "role": "reuse"
+    },
+    {
+      "key": "O021",
+      "id": "79e9ab41-2bb4-54f3-8615-2dd3e8efabff",
+      "sample_id": "e5c7720d-dd0e-5528-8825-b2304c94d463",
+      "group_id": "89084c72-b73d-59a2-84a1-2becf58a8240",
+      "specimen_id": "040e85c8-9dd2-5d21-9bc6-c89df1d3d939",
+      "method": "Review",
+      "method_abbreviation": "",
+      "source_observation_id": "b15c542c-a6c0-57b1-b6ea-249409ed2e8f",
+      "result": "ZKD3 in the EC comparison.",
+      "assessments": {},
+      "published_interpretation": "Sampling may have been near a hearth.",
+      "justification": "No new EC measurement.",
+      "reference": "Discussion of Shen et al. (2004)",
+      "use_in_inference": false,
+      "exclusion_reason": "Reused data.",
+      "role": "reuse"
+    },
+    {
+      "key": "O022",
+      "id": "acff631a-cfc4-575c-a3eb-d58169f020ed",
+      "sample_id": "d8934d93-fba4-57e1-9742-06a381a8e857",
+      "group_id": "89084c72-b73d-59a2-84a1-2becf58a8240",
+      "specimen_id": "26ad9681-42f8-506e-8bad-f046a8d906aa",
+      "method": "Review",
+      "method_abbreviation": "",
+      "source_observation_id": "2f831840-93ee-5442-a3ae-683717fd8a57",
+      "result": "ZKD4 in the EC comparison.",
+      "assessments": {},
+      "published_interpretation": "Outside-cave comparator.",
+      "justification": "No new EC measurement.",
+      "reference": "Discussion of Shen et al. (2004)",
+      "use_in_inference": false,
+      "exclusion_reason": "Reused data.",
+      "role": "reuse"
+    },
+    {
+      "key": "O023",
+      "id": "a2027799-771e-515b-8a1c-5192b94f387a",
+      "sample_id": "09082912-1e63-5c9c-9216-b5eeb856a4b3",
+      "group_id": "45b61810-0e97-5850-9ef5-68be2667cb8f",
+      "specimen_id": "4830f756-f66a-56ef-8ccd-5cfbb46ac9f2",
+      "method": "Review",
+      "method_abbreviation": "",
+      "source_observation_id": "47fd044b-4ef2-58d7-9dbd-2af8c48b9b87",
+      "result": "ZKD1 reproduced as 3.88%.",
+      "assessments": {},
+      "published_interpretation": "",
+      "justification": "Table uses %, text uses ‰.",
+      "reference": "Table 3",
+      "use_in_inference": false,
+      "exclusion_reason": "Reproduced data.",
+      "role": "reuse"
+    },
+    {
+      "key": "O024",
+      "id": "a360e7ef-1b0a-5e89-a435-c064ce68ed44",
+      "sample_id": "4533cc2c-c505-590f-89de-f8247921bb50",
+      "group_id": "45b61810-0e97-5850-9ef5-68be2667cb8f",
+      "specimen_id": "f6a52c04-6e74-5fbe-ae6f-88583a8e8e8a",
+      "method": "Review",
+      "method_abbreviation": "",
+      "source_observation_id": "9cbb91af-1fce-5618-8927-736f384ca665",
+      "result": "ZKD2 reproduced as 1.87%.",
+      "assessments": {},
+      "published_interpretation": "",
+      "justification": "Table uses %, text uses ‰.",
+      "reference": "Table 3",
+      "use_in_inference": false,
+      "exclusion_reason": "Reproduced data.",
+      "role": "reuse"
+    },
+    {
+      "key": "O025",
+      "id": "e0496ae2-a1c1-5344-942b-82b797f98b7e",
+      "sample_id": "e5c7720d-dd0e-5528-8825-b2304c94d463",
+      "group_id": "45b61810-0e97-5850-9ef5-68be2667cb8f",
+      "specimen_id": "040e85c8-9dd2-5d21-9bc6-c89df1d3d939",
+      "method": "Review",
+      "method_abbreviation": "",
+      "source_observation_id": "b15c542c-a6c0-57b1-b6ea-249409ed2e8f",
+      "result": "ZKD3 reproduced as 1.11%.",
+      "assessments": {},
+      "published_interpretation": "",
+      "justification": "Table uses %, text uses ‰.",
+      "reference": "Table 3",
+      "use_in_inference": false,
+      "exclusion_reason": "Reproduced data.",
+      "role": "reuse"
+    },
+    {
+      "key": "O026",
+      "id": "310cce1d-aa68-56fa-8ad1-100c5514e93e",
+      "sample_id": "d8934d93-fba4-57e1-9742-06a381a8e857",
+      "group_id": "45b61810-0e97-5850-9ef5-68be2667cb8f",
+      "specimen_id": "26ad9681-42f8-506e-8bad-f046a8d906aa",
+      "method": "Review",
+      "method_abbreviation": "",
+      "source_observation_id": "2f831840-93ee-5442-a3ae-683717fd8a57",
+      "result": "ZKD4 reproduced as 0.12%.",
+      "assessments": {},
+      "published_interpretation": "",
+      "justification": "Table uses %, text uses ‰.",
+      "reference": "Table 3",
+      "use_in_inference": false,
+      "exclusion_reason": "Reproduced data.",
+      "role": "reuse"
+    }
+  ]
+}
