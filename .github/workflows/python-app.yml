@@ -59,12 +59,25 @@ jobs:
         with:
           name: FireEVA-macOS
           path: FireEVA-macOS.zip
+     
+  release:
+    name: Publish Release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/')
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download all builds
+        uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
 
       - name: Publish GitHub Release
-        if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            FireEVA-Windows.zip
-            FireEVA-macOS.zip
+            dist/FireEVA-Windows.zip
+            dist/FireEVA-macOS.zip
           generate_release_notes: true
+
