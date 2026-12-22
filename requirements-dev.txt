@@ -1,0 +1,4 @@
+# Optional development and test tools
+-r requirements-build.txt
+
+pytest>=8,<9

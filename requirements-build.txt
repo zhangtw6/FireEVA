@@ -1,0 +1,4 @@
+# Dependencies required to build distributable applications
+-r requirements.txt
+
+PyInstaller>=6.10,<7
