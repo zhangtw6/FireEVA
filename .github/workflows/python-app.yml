@@ -45,6 +45,7 @@ jobs:
         if: runner.os == 'Windows'
         run: |
           python -m PyInstaller --noconfirm --clean --onefile --windowed --name FireEVA main.py
+          Compress-Archive -Path dist/FireEVA.exe -DestinationPath FireEVA-Windows.zip
 
       - name: Build macOS application
         if: runner.os == 'macOS'
@@ -57,7 +58,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: FireEVA-Windows
-          path: dist/FireEVA.exe
+          path: FireEVA-Windows.zip
           if-no-files-found: error
 
       - name: Upload macOS build
