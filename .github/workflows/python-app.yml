@@ -86,6 +86,6 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            dist/FireEVA.exe
+            dist/FireEVA-Windows.zip
             dist/FireEVA-macOS.zip
           generate_release_notes: true
