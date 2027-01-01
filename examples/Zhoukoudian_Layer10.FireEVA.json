@@ -27,7 +27,7 @@
     {
       "authors": "Guo, S., Zhou, S., Meng, W., Zhang, P., Sun, S., Hao, X., Liu, S., Zhang, F., Hu, R., & Liu, J.",
       "citation": "Guo et al. (1980)",
-      "full_citation": "Guo, S., Zhou, S., Meng, W., Zhang, P., Sun, S., Hao, X., Liu, S., Zhang, F., Hu, R., & Liu, J. (1980). Liebian jingjifa ceding Beijing yuanren de niandai [Fission track dating of Peking Man]. Chinese Science Bulletin, 25(24), 1137–1139. https://doi.org/10.1360/csb1980-25-24-1137",
+      "full_citation": "Guo, S., Zhou, S., Meng, W., Zhang, P., Sun, S., Hao, X., Liu, S., Zhang, F., Hu, R., & Liu, J. (1980). Fission track dating of Peking Man. Chinese Science Bulletin, 25(24), 1137–1139. https://doi.org/10.1360/csb1980-25-24-1137",
       "title": "Fission track dating of Peking Man\n裂变径迹法测定北京猿人的年代",
       "reference": "10.1360/csb1980-25-24-1137",
       "year": "1980",
@@ -57,7 +57,7 @@
     {
       "authors": "Guo, S., Liu, S., Sun, S., Zhang, F., Zhou, S., Hao, X., Hu, R., Meng, W., Zhang, P., & Liu, J.",
       "citation": "Guo et al. (1991)",
-      "full_citation": "Guo, S., Liu, S., Sun, S., Zhang, F., Zhou, S., Hao, X., Hu, R., Meng, W., Zhang, P., & Liu, J. (1991). Beijing yuanren yizhi di si ceng liebian jingjifa niandai ceding [Fission track dating of 4th layer of the Peking Man Site]. Acta Anthropologica Sinica, 10(1), 73–77.",
+      "full_citation": "Guo, S., Liu, S., Sun, S., Zhang, F., Zhou, S., Hao, X., Hu, R., Meng, W., Zhang, P., & Liu, J. (1991). Fission track dating of 4th layer of the Peking Man Site. Acta Anthropologica Sinica, 10(1), 73–77.",
       "title": "Fission track dating of 4th layer of the Peking Man Site\n北京猿人遗址第四层裂变径迹法年代测定",
       "reference": "https://www.anthropol.ac.cn/CN/Y1991/V10/I01/73",
       "year": "1991",
@@ -90,7 +90,7 @@
     {
       "authors": "Guo, S.",
       "citation": "Guo (1998)",
-      "full_citation": "Guo, S. (1998). Zhoukoudian Beijing yuanren yonghuo he cunzai huijin de liebian jingji zhengju [Fission-track evidence for fire use and the presence of ash at the Peking Man Site, Zhoukoudian]. Acta Anthropologica Sinica, 17(4), 325–326.",
+      "full_citation": "Guo, S. (1998). [Fission-track evidence for fire use and the presence of ash at the Peking Man Site, Zhoukoudian. Acta Anthropologica Sinica, 17(4), 325–326.",
       "title": "Fission-track evidence for fire use and the presence of ash at the Peking Man Site, Zhoukoudian\n周口店北京猿人用火和存在灰烬的裂变径迹证据",
       "reference": "https://www.anthropol.ac.cn/CN/Y1998/V17/I04/317",
       "year": "1998",
@@ -105,8 +105,8 @@
     {
       "authors": "Liu, Z., Zhou, C., & Huang, Q.",
       "citation": "Liu et al. (1998)",
-      "full_citation": "Liu, Z., Zhou, C., & Huang, Q. (1998). Guanyu Zhoukoudian di 1 didian Beijing ren de yonghuo: Cong dongxue dimao yu chenji fenxi [On the use of fire by Peking Man at Zhoukoudian Locality 1: Evidence from cave geomorphology and sedimentation]. Acta Anthropologica Sinica, 17(4), 327–329.",
-      "title": "On the use of fire by Peking Man at Zhoukoudian Locality 1: Evidence from cave geomorphology and sedimentation\n关于周口店第1地点北京人的用火——从洞穴地貌与沉积分析",
+      "full_citation": "Liu, Z., Zhou, C., & Huang, Q. (1998). On the use of fire by Peking Man at Zhoukoudian Locality 1: Evidence from cave geomorphology and sedimentation. Acta Anthropologica Sinica, 17(4), 327–329.",
+      "title": "On the use of fire by Peking Man at Zhoukoudian Locality 1: Evidence from cave geomorphology and sedimentation\n关于周口店第1地点北京人的用火—从洞穴地貌与沉积分析",
       "reference": "https://www.anthropol.ac.cn/CN/Y1998/V17/I04/317",
       "year": "1998",
       "id": "f1cd84a5-e049-5b16-bfbc-d514ae940867",
@@ -668,7 +668,7 @@
       "method": "Macroscopy and infrared spectroscopy",
       "method_abbreviation": "",
       "source_observation_id": "",
-      "result": "Five of 42 fragments had uniformly black or grey fracture surfaces. Infrared spectra indicated burned organics in the dark subset and oxides in tested surface spots on other bones.",
+      "result": "5 of 42 fragments had uniformly black or grey fracture surfaces. Infrared spectra indicated burned organics in the dark subset and oxides in tested surface spots on other bones.",
       "assessments": {
         "T": {
           "status": "selected",
@@ -692,7 +692,7 @@
       },
       "published_interpretation": "Burning distinguished from oxide staining.",
       "justification": "Burning is supported for the subset only. The place of burning is unknown.",
-      "reference": "pp. 251–252, Fig. 2",
+      "reference": "",
       "use_in_inference": true,
       "exclusion_reason": "",
       "role": "original"
@@ -732,7 +732,7 @@
       "method": "Macroscopy and infrared spectroscopy",
       "method_abbreviation": "",
       "source_observation_id": "",
-      "result": "Seven of 278 bones were uniformly black. The single fragment tested was confirmed burned.",
+      "result": "7 of 278 bones were uniformly black. One fragment tested was confirmed burned.",
       "assessments": {
         "T": {
           "status": "selected",
@@ -756,7 +756,7 @@
       },
       "published_interpretation": "The other six may also be burned.",
       "justification": "Only the tested fragment supports burning. The other six remain unconfirmed.",
-      "reference": "p. 251",
+      "reference": "",
       "use_in_inference": true,
       "exclusion_reason": "",
       "role": "original"
@@ -870,7 +870,7 @@
       "assessments": {},
       "published_interpretation": "Possible biological disturbance.",
       "justification": "No direct link to a specific burned bone.",
-      "reference": "pp. 496–497, Fig. 11 and Appendix 2",
+      "reference": "",
       "use_in_inference": true,
       "exclusion_reason": "",
       "role": "original"
